@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Euro Coin Collection</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <h1>Nils Münzsammlung</h1>
+
+  <div class="search-container toolbar">
+    <input type="text" id="search" placeholder="Suchen…">
+    <span id="filter-icon" class="filter-icon" title="Filter" role="button" tabindex="0" aria-label="Filter">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M3 5h18M6 12h12M10 19h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </span>
+    <span id="sort-icon" class="sort-icon" title="Sortieren" role="button" tabindex="0" aria-label="Sortieren">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M7 4v16M7 20l-3-3m3 3l3-3M17 4l3 3m-3-3l-3 3M17 20V4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+    <a href="impressum.html" id="info-icon" class="info-icon" title="Impressum & Datenschutz" aria-label="Impressum & Datenschutz">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+        <path d="M12 17v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="12" cy="7.5" r="1" fill="currentColor"/>
+      </svg>
+    </a>
+    <div id="filter-menu" class="filter-menu">
+      <label for="country-filter">Nach Land filtern:</label>
+      <select id="country-filter">
+        <option value="">Alle</option>
+        <option value="Andorra">Andorra</option>
+        <option value="Belgien">Belgien</option>
+        <option value="Deutschland">Deutschland</option>
+        <option value="Estland">Estland</option>
+        <option value="Finnland">Finnland</option>
+        <option value="Frankreich">Frankreich</option>
+        <option value="Griechenland">Griechenland</option>
+        <option value="Irland">Irland</option>
+        <option value="Italien">Italien</option>
+        <option value="Kroatien">Kroatien</option>
+        <option value="Lettland">Lettland</option>
+        <option value="Litauen">Litauen</option>
+        <option value="Luxemburg">Luxemburg</option>
+        <option value="Malta">Malta</option>
+        <option value="Monaco">Monaco</option>
+        <option value="Niederlande">Niederlande</option>
+        <option value="Österreich">Österreich</option>
+        <option value="Portugal">Portugal</option>
+        <option value="San Marino">San Marino</option>
+        <option value="Slowakei">Slowakei</option>
+        <option value="Slowenien">Slowenien</option>
+        <option value="Spanien">Spanien</option>
+        <option value="Vatikanstadt">Vatikanstadt</option>
+        <option value="Zypern">Zypern</option>
+      </select>
+
+      <label for="rarity-filter">Nach Seltenheit filtern:</label>
+      <select id="rarity-filter">
+        <option value="">Alle</option>
+        <option value="Common">Common</option>
+        <option value="Uncommon">Uncommon</option>
+        <option value="Rare">Rare</option>
+        <option value="Legendary">Legendary</option>
+      </select>
+
+      <label for="owned-filter">Nach Besitz filtern:</label>
+      <select id="owned-filter">
+        <option value="">Alle</option>
+        <option value="true">Im Besitz</option>
+        <option value="false">Nicht im Besitz</option>
+      </select>
+    </div>
+    <div id="sort-menu" class="sort-menu">
+      <label>Sortieren nach:</label>
+      <button class="sort-option" data-key="year" data-order="asc">Jahr aufsteigend</button>
+      <button class="sort-option" data-key="year" data-order="desc">Jahr absteigend</button>
+      <button class="sort-option" data-key="rarity" data-order="asc">Seltenheit aufsteigend</button>
+      <button class="sort-option" data-key="rarity" data-order="desc">Seltenheit absteigend</button>
+      <button class="sort-option" data-key="owned" data-order="asc">Besitz aufsteigend</button>
+      <button class="sort-option" data-key="owned" data-order="desc">Besitz absteigend</button>
+    </div>
+  </div>
+
+  <div id="coin-container"></div>
+
+</body>
+</html>
